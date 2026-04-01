@@ -12,3 +12,6 @@
 ## Captura de admin y Visualización de modelo
 ![Captura del admin](.\docs\imagen_4.png)
 ![visualización del modelo](.\docs\imagen_5.png)
+
+## Mostrar Front
+![Mostrar Front](.\docs\imagen_6.png)
