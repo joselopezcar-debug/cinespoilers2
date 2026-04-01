@@ -10,4 +10,5 @@
 ![Levantamiento de entorno](.\docs\imagen_3.png)
 
 ## Captura de admin y Visualización de modelo
-![Levantamiento de entorno](.\docs\imagen_4.png)(.\docs\imagen_5.png)
+![Captura del admin](.\docs\imagen_4.png)
+![visualización del modelo](.\docs\imagen_5.png)
