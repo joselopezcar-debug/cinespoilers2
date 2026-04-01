@@ -8,3 +8,6 @@
 
 ## Levantamiento del entorno
 ![Levantamiento de entorno](.\docs\imagen_3.png)
+
+## Captura de admin y Visualización de modelo
+![Levantamiento de entorno](.\docs\imagen_4.png)(.\docs\imagen_5.png)
